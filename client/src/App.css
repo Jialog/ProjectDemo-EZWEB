@@ -1,0 +1,77 @@
+.nav-item a:hover, .nav-block:hover{
+  color: white !important;
+  background-color: #0D6EFD;
+  transition: 0.3s;
+}
+
+.start-block:hover{
+  background-color: rgba(255, 255, 255, 0.759) !important;
+  transition: 0.3s;
+}
+
+
+.nav-link {
+  cursor: pointer;
+}
+
+.active-nav-block, .preview-nav {
+  color: white !important;
+  background-color: #0D6EFD;
+}
+.nav-block,.active-preview-nav {
+  color: #0D6EFD;
+  background-color: white;
+}
+.preview-nav:hover {
+  color: #0D6EFD !important;
+  background-color: white;
+  transition: 0.3s;
+}
+
+.add-button:hover {
+  color: #00ff91;
+  transition: 0.3s;
+}
+
+.hover-red:hover {
+  background: red;
+}
+
+.hover-green:hover {
+  background: green;
+}
+
+
+
+.active-menu-option{
+  cursor: pointer;
+}
+
+.clickable{
+  cursor: pointer;
+}
+
+.inactive-menu-option:hover{
+  cursor: default;
+}
+
+
+.active-menu-option:hover{
+  background: #0088ff;
+}
+.input-text:focus {
+  outline: none;
+  overflow: auto;
+}
+
+.save-button-big{
+  background: #0088ff;
+}
+
+.save-button-big:hover {
+  background: rgb(108, 231, 255);
+  transition: 0.5s;
+}
+
+
+
